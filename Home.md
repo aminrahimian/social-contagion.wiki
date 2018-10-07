@@ -11,6 +11,14 @@ In **models.py** we implement classes for different models of contagion on netwo
 
 # Computing spread times on random graphs and empirical networks
 
-The main method to compute spread time statistics is **avg_speed_of_spread()** implemented in **class contagion_model()** in **models.py**.  
+The main method to compute spread time statistics is **avg_speed_of_spread()** implemented in **class contagion_model()** in **models.py**. This method is used in  
+**computing_spread_time_c1_c2_interpolation.py**
+**computing_spread_time_c_1_union_ER.py**
+**computing_spread_time_ck_union_ER.py**
+for theory simulations that measure soreading times over random graphs that are cycle-powers with edges rewired.
+
+![complex_contagion_spread](http://web.mit.edu/rahimian/www/social_contagion/mechanism_spread.png)
+
+![complex_contagion_over_cycle_union_random_graph](https://youtu.be/7WNtNc-0FHk)
 
  
