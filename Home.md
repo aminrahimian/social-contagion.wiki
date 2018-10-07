@@ -35,13 +35,9 @@ A demo of complex contagion spread over cycle-power union random graph: https://
 
 We measure the spread times over empirical social network data that are publically available online (linked in the paper). This is done in **measuring_spread_time_real_networks.py**. In **measuring_strcutural_properties_real_networks.py** we provide measurements for the geometric properties of these networks as well. The measured samples are saved in pkl files. The pickled samples are then collected in CSV by **dump_properties_data.py** and **dump_spreading_data.py**. The collected data is analyzed in R using **plot_spreading_times_banerjee.R**, **plot_spreading_times_cai.R**, **plot_spreading_times_chami.R** for the three data sets. The output plots are for the empirical cumulative distribution function (ECDF) of the spreading samples collected over individual villages in each dataset, as well as the aggregate ECDF over the entire data sets. We perform these measurements under various structural interventions on the original networks that include random rewiring, as well as random and triad-closing edge additions. 
 
-![individual_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_ecdfs_model_1.pdf)
+![individual_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_ecdfs_model_1.png)
 
-![Overall_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_ecdfs_overall_model_1.pdf)
-
-
-![Difference_ECDF](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_diff_in_ecdfs_random_vs_triadic.pdf)
+![Overall_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_ecdfs_overall_model_1.png)
 
 
-
- 
+![Difference_ECDF](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_diff_in_ecdfs_random_vs_triadic.png)
