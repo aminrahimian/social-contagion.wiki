@@ -37,7 +37,7 @@ We measure the spread times over empirical social network data that are publical
 
 ![individual_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_ecdfs_model_1.png)
 
-![Overall_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_ecdfs_overall_model_1.png)
+![Overall_ECDF_overlaid](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_ecdf_overall_model_1.png)
 
 
 ![Difference_ECDF](http://web.mit.edu/rahimian/www/social_contagion/cai_time_to_spread_many_diff_in_ecdfs_random_vs_triadic.png)
