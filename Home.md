@@ -2,12 +2,12 @@ We provide code to reproduce simulations and plots for our paper entitled, **Lon
 
 # The Models
 
-In **models.py** we implement classes for different models of contagion on networks. There are methods to generate different random graphs, simulates time series of spreading process on them, and measure statistics of the spreading times. The basic block diagram of an agent in a network is as follows:
+In **models.py** we implement classes for different models of contagion on networks. There are methods to generate different random graphs, simulates time series of spreading processes on them, and measure statistics of the spreading times. The basic block diagram of an agent in a network is as follows:
 
 
 ![agent_model](http://web.mit.edu/rahimian/www/social_contagion/contagion_agent_model.png)
 
-
+The **active (0.5)** and **inactive (-0.5)** **infected (1.0)** states describe a situation where adopter agents may transition into a state where they are not effective in turning their neighboring non-adopters into adopters. We refer to this state as a **-0.5=inactive*infected** state and allow infected agents to transition back and forth between **active** and **inactive** states with probabilities **alpha** and **gamma**. We also allow a probability **delta** for infected agents to transition back into the **susceptible** state. 
 
 # Computing spread times
 
