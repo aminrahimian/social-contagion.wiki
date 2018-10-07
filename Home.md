@@ -19,7 +19,7 @@ The main method to compute spread time statistics is **avg_speed_of_spread()** i
 
 **computing_spread_time_ck_union_ER.py**
 
-for theory simulations that measure spreading times over random graphs that are cycle-powers with edges rewired.
+for theory simulations that measure spreading times over random graphs that are randomly rewired cycle-power graphs.
 
 ![complex_contagion_spread_mechanism](http://web.mit.edu/rahimian/www/social_contagion/mechanism_spread.png)
 
